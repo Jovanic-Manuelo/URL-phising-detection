@@ -13,7 +13,7 @@
   <div class="stat"><b>{{ '%.1f'|format(t.recall * 100) }}%</b><span>recall phishing</span></div>
   <div class="stat"><b>{{ '%.1f'|format(t.f1 * 100) }}%</b><span>F1 phishing</span></div>
 </section>
-<p class="muted small center">Diukur pada data uji ({{ '{:,}'.format(meta.split.test) }} URL) dari domain yang tidak pernah muncul saat pelatihan.</p>
+<p class="muted small center">Diukur pada data uji ({{ '{:,}'.format(meta.split.test) }} URL) yang tidak dipakai saat pelatihan. Data dibagi acak, jadi sebagian domainnya juga muncul di data latih.</p>
 
 <section class="cols">
   <div class="card">

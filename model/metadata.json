@@ -54,7 +54,7 @@
     "train": 306475,
     "val": 65673,
     "test": 65674,
-    "method": "GroupShuffleSplit per domain (70/15/15)"
+    "method": "train_test_split acak, stratified (70/15/15)"
   },
   "test_metrics": {
     "accuracy": 0.9417,
