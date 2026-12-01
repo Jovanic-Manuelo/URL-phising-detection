@@ -1,7 +1,7 @@
 {
-  "model_name": "Random Forest",
-  "threshold": 0.55,
-  "trained_at": "2026-11-14 22:45",
+  "model_name": "Hist Gradient Boosting",
+  "threshold": 0.7,
+  "trained_at": "2026-11-24 14:02",
   "sklearn_version": "1.9.1",
   "feature_names": [
     "url_length",
@@ -46,110 +46,122 @@
     "doi": "10.17632/vfszbj9b36.1",
     "url": "https://data.mendeley.com/datasets/vfszbj9b36/1",
     "n_raw": 450176,
-    "n_clean": 437827,
+    "n_clean": 437822,
     "n_legitimate": 345607,
-    "n_phishing": 92220
+    "n_phishing": 92215
   },
   "split": {
-    "train": 308191,
-    "val": 60346,
-    "test": 69290,
+    "train": 306475,
+    "val": 65673,
+    "test": 65674,
     "method": "GroupShuffleSplit per domain (70/15/15)"
   },
   "test_metrics": {
-    "accuracy": 0.9177,
-    "precision": 0.7804,
-    "recall": 0.8341,
-    "f1": 0.8063
+    "accuracy": 0.9417,
+    "precision": 0.878,
+    "recall": 0.8399,
+    "f1": 0.8585
   },
   "confusion_matrix": {
-    "tn": 51715,
-    "fp": 3341,
-    "fn": 2362,
-    "tp": 11872
+    "tn": 50226,
+    "fp": 1615,
+    "fn": 2215,
+    "tp": 11618
   },
   "validation_comparison": [
     {
       "model": "Dummy (kelas terbanyak)",
-      "val_accuracy": 0.7653,
+      "val_accuracy": 0.7894,
       "val_precision": 0.0,
       "val_recall": 0.0,
       "val_f1": 0.0,
+      "val_roc_auc": 0.5,
+      "val_pr_auc": 0.2106,
       "train_f1": 0.0,
+      "train_pr_auc": 0.2106,
       "waktu_latih_detik": 0.0
     },
     {
       "model": "Logistic Regression",
-      "val_accuracy": 0.8351,
-      "val_precision": 0.6287,
-      "val_recall": 0.7259,
-      "val_f1": 0.6738,
-      "train_f1": 0.7221,
-      "waktu_latih_detik": 1.4
+      "val_accuracy": 0.8706,
+      "val_precision": 0.6695,
+      "val_recall": 0.7617,
+      "val_f1": 0.7126,
+      "val_roc_auc": 0.9094,
+      "val_pr_auc": 0.8167,
+      "train_f1": 0.7077,
+      "train_pr_auc": 0.8115,
+      "waktu_latih_detik": 2.2
     },
     {
       "model": "Random Forest",
-      "val_accuracy": 0.8939,
-      "val_precision": 0.7469,
-      "val_recall": 0.829,
-      "val_f1": 0.7858,
-      "train_f1": 0.8745,
-      "waktu_latih_detik": 29.5
+      "val_accuracy": 0.9287,
+      "val_precision": 0.7988,
+      "val_recall": 0.8844,
+      "val_f1": 0.8394,
+      "val_roc_auc": 0.972,
+      "val_pr_auc": 0.9317,
+      "train_f1": 0.8626,
+      "train_pr_auc": 0.9519,
+      "waktu_latih_detik": 22.0
     },
     {
       "model": "Hist Gradient Boosting",
-      "val_accuracy": 0.8852,
-      "val_precision": 0.7137,
-      "val_recall": 0.8536,
-      "val_f1": 0.7774,
-      "train_f1": 0.8464,
-      "waktu_latih_detik": 11.4
+      "val_accuracy": 0.9235,
+      "val_precision": 0.7747,
+      "val_recall": 0.8981,
+      "val_f1": 0.8319,
+      "val_roc_auc": 0.9731,
+      "val_pr_auc": 0.9358,
+      "train_f1": 0.8397,
+      "train_pr_auc": 0.9416,
+      "waktu_latih_detik": 10.9
     }
   ],
   "test_comparison": [
     {
       "model": "Dummy (kelas terbanyak)",
-      "accuracy": 0.7946,
+      "accuracy": 0.7894,
       "precision": 0.0,
       "recall": 0.0,
       "f1": 0.0
     },
     {
       "model": "Logistic Regression",
-      "accuracy": 0.8645,
-      "precision": 0.6454,
-      "recall": 0.7556,
-      "f1": 0.6962
+      "accuracy": 0.8707,
+      "precision": 0.6711,
+      "recall": 0.7572,
+      "f1": 0.7115
     },
     {
       "model": "Random Forest",
-      "accuracy": 0.9177,
-      "precision": 0.7804,
-      "recall": 0.8341,
-      "f1": 0.8063
+      "accuracy": 0.9296,
+      "precision": 0.801,
+      "recall": 0.8857,
+      "f1": 0.8413
     },
     {
       "model": "Hist Gradient Boosting",
-      "accuracy": 0.9095,
-      "precision": 0.7304,
-      "recall": 0.8865,
-      "f1": 0.8009
+      "accuracy": 0.9417,
+      "precision": 0.878,
+      "recall": 0.8399,
+      "f1": 0.8585
     }
   ],
   "external_test": {
     "n": 51273,
-    "recall": 0.8069
+    "recall": 0.7907
   },
   "top_features": {
-    "is_common_tld": 0.0752,
-    "n_suspicious_words": 0.0641,
-    "has_php": 0.0433,
-    "n_hyphens_path": 0.0414,
-    "longest_path_token": 0.0263,
-    "path_depth": 0.0252,
-    "n_digits_path": 0.0234,
-    "path_entropy": 0.0133,
-    "brand_outside_domain": 0.0126,
-    "path_length": 0.0113
+    "path_length": 0.1275,
+    "is_common_tld": 0.0782,
+    "n_special_total": 0.0774,
+    "path_entropy": 0.058,
+    "n_question": 0.0555,
+    "path_depth": 0.0547,
+    "n_digits_path": 0.0512,
+    "n_suspicious_words": 0.051,
+    "n_hyphens_path": 0.0463,
+    "longest_path_token": 0.0349
   }
 }
