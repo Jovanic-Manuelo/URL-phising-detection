@@ -90,11 +90,11 @@ jalankan ulang notebook untuk membuat model dengan versi kalian.
 python uji_fungsi.py
 ```
 
-## Hasil singkat (data uji, domain tidak pernah dilihat saat training)
+## Hasil singkat (data uji, pembagian acak 70/15/15)
 
 | Accuracy | Precision (phishing) | Recall (phishing) | F1 (phishing) |
 |---|---|---|---|
-| 0,918 | 0,780 | 0,834 | 0,806 |
+| 0,942 | 0,878 | 0,840 | 0,859 |
 
 ## Sumber
 
