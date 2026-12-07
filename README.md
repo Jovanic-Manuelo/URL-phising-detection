@@ -13,7 +13,7 @@ machine learning yang dilatih dari "Phishing URL dataset" (Mendeley Data).
 | `features.py` | Normalisasi URL + 36 fitur leksikal. Dipakai notebook DAN aplikasi |
 | `app.py` | Aplikasi Flask |
 | `templates/`, `static/` | Tampilan aplikasi (HTML, CSS, grafik dari notebook) |
-| `model/phishing_url_pipeline.joblib` | Pipeline terlatih (ekstraksi fitur + Random Forest) |
+| `model/phishing_url_pipeline.joblib` | Pipeline terlatih (ekstraksi fitur + Hist Gradient Boosting) |
 | `model/metadata.json` | Threshold, metrik, dan info data untuk halaman Info Model |
 | `uji_fungsi.py`, `hasil_uji_fungsi.csv` | Uji fungsi aplikasi dan hasilnya |
 | `data/Phishing URL dataset/` | Dataset asli (2 file CSV) |
